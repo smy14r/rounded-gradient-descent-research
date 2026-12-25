@@ -1,0 +1,10 @@
+{
+  "hessian": [
+    [2, -1, 0],
+    [-1, 2, -1],
+    [0, -1, 2]
+  ],
+  "continuous_minimum": [-3, -4, -3],
+  "learning_rate": "1/4",
+  "grid_spacing": 1
+}

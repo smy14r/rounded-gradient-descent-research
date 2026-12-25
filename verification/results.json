@@ -1,0 +1,185 @@
+{
+  "python": "3.13.5",
+  "research_tests": {
+    "tests": 46,
+    "status": "passed"
+  },
+  "signable_verifier": {
+    "arithmetic": "exact fractions; complete inverse-cell boxes; actual rounded map",
+    "signable_models": 61,
+    "checked_equality_vertices": 128,
+    "interior_perturbations_per_vertex": 3,
+    "near_singular_nonself_predecessors": 48,
+    "near_singular_predecessors_outside_window": [
+      [
+        "16",
+        "-11"
+      ],
+      [
+        "19",
+        "-13"
+      ]
+    ],
+    "unrestricted_3d_counterexample": {
+      "maximizing_sign": [
+        "-1",
+        "1",
+        "-1"
+      ],
+      "minimum": [
+        "1066/735",
+        "-6806/2205",
+        "4264/735"
+      ],
+      "bound": "467318/19845",
+      "proposed_threshold": "2290427/79380",
+      "actual_threshold": "1214671/39690",
+      "excess": "7/4"
+    },
+    "status": "passed",
+    "limitations": "Finite examples, not universal proof or independent specialist assessment."
+  },
+  "sign_free_verifier": {
+    "seed": 20261223,
+    "arithmetic": "exact fractions; complete inverse-cell boxes; actual rounded map",
+    "models": 36,
+    "terminals": 336,
+    "equal_thresholds": 80,
+    "strict_thresholds": 256,
+    "no_nonself_predecessors": 0,
+    "nonself_predecessors": 2064,
+    "nonmaximizing_signs": 262,
+    "status": "passed",
+    "limitations": "Finite checks, not universal proof or independent specialist assessment."
+  },
+  "example": {
+    "study_kind": "sign_conditioned_nd_bound_attainment_novelty_unverified",
+    "status": "attainable",
+    "model": {
+      "hessian": [
+        [
+          "2",
+          "-1",
+          "0"
+        ],
+        [
+          "-1",
+          "2",
+          "-1"
+        ],
+        [
+          "0",
+          "-1",
+          "2"
+        ]
+      ],
+      "continuous_minimum": [
+        "-3",
+        "-4",
+        "-3"
+      ],
+      "learning_rate": "1/4",
+      "grid_spacing": "1"
+    },
+    "initial_error_budget": "13",
+    "total_error_bound": "10",
+    "minimum_attainment_budget": "13",
+    "vertices": [
+      {
+        "gradient": [
+          "-2",
+          "-2",
+          "-2"
+        ],
+        "terminal_candidate": [
+          "-6",
+          "-8",
+          "-6"
+        ],
+        "status": "attainable",
+        "minimum_predecessor_budget": "13",
+        "predecessors": [
+          [
+            "-7",
+            "-8",
+            "-6"
+          ],
+          [
+            "-6",
+            "-9",
+            "-6"
+          ],
+          [
+            "-6",
+            "-8",
+            "-7"
+          ]
+        ]
+      },
+      {
+        "gradient": [
+          "2",
+          "2",
+          "2"
+        ],
+        "terminal_candidate": [
+          "0",
+          "0",
+          "0"
+        ],
+        "status": "attainable",
+        "minimum_predecessor_budget": "13",
+        "predecessors": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "cheapest_attaining_starts": [
+      [
+        "-7",
+        "-8",
+        "-6"
+      ],
+      [
+        "-6",
+        "-9",
+        "-6"
+      ],
+      [
+        "-6",
+        "-8",
+        "-7"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "limitations": "Finite exact checks with shared matrix helpers; not independent specialist certification or proof of novelty."
+}
